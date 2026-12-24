@@ -1,0 +1,26 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center; 
+    align-items: center;
+    padding: 30px;
+    box-sizing: border-box;
+    border: 1px solid black;
+}
+
+.box{
+    width: 300px;
+    padding: 20px;
+    display: flex;
+    box-shadow: 0 2px 5px lightgray;
+    text-align: center;
+    background-color: white;
+    gap: 20px;
+    border: 1px solid white;
+}
+.box p{
+    font-size: 13px;
+    color: grey;
+    line-height: 1.5;
+
+}
